@@ -1,4 +1,4 @@
-# Welcome to the Simple Player Messages wiki
+# Welcome to the OpenURL wiki
 
 [![Issue Count](https://codeclimate.com/github/viral32111/openurl/badges/issue_count.svg)](https://github.com/viral32111/openurl)
 
