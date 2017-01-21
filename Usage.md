@@ -1,4 +1,4 @@
-To open the main menu type '/url' in chat, If you are a admin then the menu will open.  
+## To open the main menu type '/url' in chat, If you are a admin then the menu will open.  
 
 ### Modes:
 * When the 'Steam Web Browser' mode is ticked it means the URL will open in the Steam Overlay browser.
