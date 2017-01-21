@@ -1,3 +1,5 @@
+Welcome to the OpenURL wiki!
+=========
 This is a simple and lightweight addon that allows any server admin to open the any website on a any connected player.
 
 This addon has the ability to open the website in either a custom in-game browser or you can use the steam web browser.
