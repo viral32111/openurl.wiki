@@ -8,12 +8,6 @@ If you want to play a YouTube video you can enable the 'YouTube Video' mode and 
 
 If your worried about other players opening rude or illegal websites on players, Don't be. The player that you want to open the website on has to verify that they want to open it before anything happens.
 
-You can open the menu by typing '/url' into chat.
-
-This is not a clientside addon, You can only use it if the server owner has it installed. You can't hop on a random server and expect to be opening websites on people.
-
 [Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=838960710)  
 [Wiki](https://github.com/viral32111/openurl/wiki)  
-[Issues](https://github.com/viral32111/openurl/issues)  
-
-Workshop: http://steamcommunity.com/sharedfiles/filedetails/?id=838960710
+[Issues](https://github.com/viral32111/openurl/issues)
