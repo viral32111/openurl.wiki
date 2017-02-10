@@ -1,0 +1,1 @@
+This is not a clientside addon, You can only use it if the server owner has it installed. You can't hop on a random server and expect to be opening websites on people.
